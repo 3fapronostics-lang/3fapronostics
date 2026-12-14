@@ -76,7 +76,7 @@ const RULES = {
       { id: 'idfo', label: 'IDF Ouest', conference: 'nord', members: ['flash b', 'lycans', 'molosses b', 'cobras'], qualified: 1 },
       { id: 'nor', label: 'NOR', conference: 'nord', members: ['boucaniers', 'conquerants', 'salamandres', 'terribles', 'leopards b'], qualified: 1 },
       { id: 'idfs', label: 'IDF Sud', conference: 'nord', members: ['mousquetaires', 'citizens', 'dragons', 'chevaliers'], qualified: 1 },
-      { id: 'idfe', label: 'IDF Est', conference: 'nord', members: ['fontenay', 'homies', 'saints', 'pygargues'], qualified: 1 },
+      { id: 'idfe', label: 'IDF Est', conference: 'nord', members: ['fontenay', 'homies', 'wranglers', 'pygargues'], qualified: 1 },
       { id: 'hdf', label: 'HDF', conference: 'nord', members: ['bears', 'coyotes', 'spartiates b', 'mustangs', 'wildcats'], qualified: 1 },
       { id: 'gre', label: 'GRE', conference: 'nord', members: ['minotaure', 'patriotes', 'geants', 'artilleurs', 'tigres'], qualified: 1 },
       { id: 'bre', label: 'BRE', conference: 'nord', members: ['kelted', 'licornes', 'tonnerre', 'celtics', 'mariners', 'the bridge'], qualified: 1 },
